@@ -830,6 +830,12 @@
   .hh-disclaimer { margin-top: 36px; padding: 20px 24px; border: 1px solid var(--line); border-left: 3px solid var(--red); background: var(--paper-2); font-size: 0.86rem; line-height: 1.6; color: var(--basalt); }
   .hh-disclaimer strong { color: var(--ink); font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; display: block; margin-bottom: 6px; font-weight: 500; }
 
+  .hh-search { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; border: 1px solid var(--line); border-top: 3px solid var(--red); background: var(--card-bg); padding: 32px; border-radius: 2px; }
+  .hh-search > div { flex: 1 1 420px; }
+  .hh-search h2 { font-size: 1.9rem; margin: 8px 0 10px; }
+  .hh-search p { margin: 0; color: var(--basalt); }
+  .hh-search-btn { font-size: 1.05rem; padding: 16px 26px; white-space: nowrap; }
+
   /* ---------- Duplex form ---------- */
   .hh-form { border: 1px solid var(--line); border-top: 3px solid var(--red); background: var(--card-bg); border-radius: 2px; padding: 30px; }
   .hh-form fieldset { border: none; margin: 0 0 26px; padding: 0 0 22px; border-bottom: 1px solid var(--line); }
@@ -937,6 +943,7 @@
           <div class="hh-cta">
             <a class="btn btn-red" href="tel:5092902069">Call or text (509) 290-2069</a>
             <a class="btn btn-outline" href="#consult">Start your duplex consultation</a>
+            <a class="btn btn-outline" href="#tour">Search duplexes</a>
           </div>
         </div>
         <div>
@@ -1006,28 +1013,14 @@
 
   <section class="block section-alt" id="tour">
     <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Spokane Duplexes &middot; $285K&ndash;$360K</div>
-        <h2>Duplexes to tour.</h2>
+      <div class="hh-search">
+        <div>
+          <div class="eyebrow">Spokane Duplexes &middot; $250K&ndash;$350K</div>
+          <h2>See duplexes for sale right now.</h2>
+          <p>Browse every active multi-family listing from $250K to $350K, updated daily from the MLS. Found one you like? Send me the address in the form below, and I'll set up a tour.</p>
+        </div>
+        <a class="btn btn-red hh-search-btn" href="https://www.homesinpacificnorthwest.com/search?sortby=latest&amp;minprice=%24250%2C000&amp;maxprice=%24350%2C000&amp;listingtype=Multi-Family&amp;page=1&amp;type=grid" target="_blank" rel="noopener">Search duplexes $250K&ndash;$350K &rarr;</a>
       </div>
-      <p style="margin-top:-12px;margin-bottom:22px;color:var(--basalt);">Nine active Spokane duplexes near the $300K example. <span class="hh-legend"></span>Highlighted: 99205 and 99207 (six homes, $290K&ndash;$330K).</p>
-      <div class="hh-table-wrap">
-        <table class="hh-table">
-          <thead><tr><th>Address</th><th>ZIP</th><th>Price</th><th>Units</th><th>Notes</th><th>Tour?</th></tr></thead>
-          <tbody>
-            <tr class="hl"><td>4302 N Cedar St</td><td>99205</td><td class="price">$290,000</td><td>2 bd/1 ba + 2 bd/1 ba</td><td>Shadle; up/down conversion in progress</td><td class="tour"><input type="checkbox" form="duplexForm" name="tour" value="4302 N Cedar St" aria-label="Tour 4302 N Cedar St"></td></tr>
-            <tr class="hl"><td>1511 W Euclid Ave</td><td>99205</td><td class="price">$305,000</td><td>2 bd/1 ba + 2 bd/1 ba</td><td>In-unit laundry, A/C each unit; $35K drop</td><td class="tour"><input type="checkbox" form="duplexForm" name="tour" value="1511 W Euclid Ave" aria-label="Tour 1511 W Euclid Ave"></td></tr>
-            <tr class="hl"><td>1017 W Augusta Ave</td><td>99205</td><td class="price">$322,500</td><td>2 bd/1 ba + 2 bd/1.5 ba</td><td>Vacant, ready to move in; $28K drop</td><td class="tour"><input type="checkbox" form="duplexForm" name="tour" value="1017 W Augusta Ave" aria-label="Tour 1017 W Augusta Ave"></td></tr>
-            <tr class="hl"><td>1207 W Shannon Ave</td><td>99205</td><td class="price">$329,000</td><td>3 bd total</td><td>Separate entrances, fenced yard</td><td class="tour"><input type="checkbox" form="duplexForm" name="tour" value="1207 W Shannon Ave" aria-label="Tour 1207 W Shannon Ave"></td></tr>
-            <tr class="hl"><td>1315 E Bridgeport Ave</td><td>99207</td><td class="price">$329,000</td><td>2 bd/1 ba + 2 bd/1 ba</td><td>Rents $1,250 + $1,100; unfinished basements</td><td class="tour"><input type="checkbox" form="duplexForm" name="tour" value="1315 E Bridgeport Ave" aria-label="Tour 1315 E Bridgeport Ave"></td></tr>
-            <tr class="hl"><td>828 E North Ave</td><td>99207</td><td class="price">$330,000</td><td>2 bd/1 ba + 2 bd/1 ba</td><td>One-car garage and storage per unit</td><td class="tour"><input type="checkbox" form="duplexForm" name="tour" value="828 E North Ave" aria-label="Tour 828 E North Ave"></td></tr>
-            <tr><td>6417 N Lee St</td><td>99217</td><td class="price">$285,000</td><td>2 bd/1 ba + 2 bd/1 ba</td><td>North Spokane; tenants in place, fenced yard</td><td class="tour"><input type="checkbox" form="duplexForm" name="tour" value="6417 N Lee St" aria-label="Tour 6417 N Lee St"></td></tr>
-            <tr><td>864 S Sherman St</td><td>99202</td><td class="price">$325,000</td><td>1 bd/1 ba + 1 bd/1 ba</td><td>Near hospitals and Perry District</td><td class="tour"><input type="checkbox" form="duplexForm" name="tour" value="864 S Sherman St" aria-label="Tour 864 S Sherman St"></td></tr>
-            <tr><td>1130 W 11th Ave</td><td>99204</td><td class="price">$360,000</td><td>4 bd/2 ba + 1 bd/1 ba</td><td>Lower South Hill; finished basement</td><td class="tour"><input type="checkbox" form="duplexForm" name="tour" value="1130 W 11th Ave" aria-label="Tour 1130 W 11th Ave"></td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="hh-fine">Source: homes.com Spokane multi-family listings, checked 12/1/2026. Listings change daily; status, price, unit mix and rents must be confirmed in the MLS before touring. Check the ones you'd like to tour, and they'll be sent with your consultation form below.</p>
     </div>
   </section>
 
@@ -1113,7 +1106,7 @@
 
         <fieldset>
           <legend><span>4</span>Anything else?</legend>
-          <p class="f-hint" style="margin:-6px 0 12px;">Duplexes you checked in the <a href="#tour" style="color:var(--red);">tour list</a> above are sent with this form.</p>
+          <div class="f-field"><label for="tourAddr">Duplexes you'd like to tour</label><textarea id="tourAddr" name="tour" placeholder="Paste addresses or links from the duplex search"></textarea></div>
           <div class="f-field"><label for="notes">Questions or notes</label><textarea id="notes" name="notes" placeholder="Questions about financing, timing, being a landlord…"></textarea></div>
           <label class="f-consent" for="consent"><input id="consent" name="consent" type="checkbox" required> <span>I agree to be contacted about buying a duplex by text, call, or email. <span class="req">*</span></span></label>
         </fieldset>
@@ -1154,7 +1147,7 @@
       </div>
       <div class="hh-disclaimer">
         <strong>Disclaimer</strong>
-        Information on this page is deemed reliable but is not guaranteed. Payment figures are an example estimate only and are not a loan offer, rate quote or commitment to lend; actual rates, payments, rents, taxes, insurance, assistance amounts and eligibility vary and must be confirmed with a licensed lender. Down payment assistance programs are subject to funding, income limits and program rules that may change at any time. Listings shown may be listed by other brokerages, change daily and may no longer be available. Vienna Sprenkel and Amplify Real Estate Services fully support the Fair Housing Act and Equal Housing Opportunity.
+        Information on this page is deemed reliable but is not guaranteed. Payment figures are an example estimate only and are not a loan offer, rate quote or commitment to lend; actual rates, payments, rents, taxes, insurance, assistance amounts and eligibility vary and must be confirmed with a licensed lender. Down payment assistance programs are subject to funding, income limits and program rules that may change at any time. Search results are provided through IDX, may include properties listed by other brokerages, change daily and are deemed reliable but not guaranteed. Vienna Sprenkel and Amplify Real Estate Services fully support the Fair Housing Act and Equal Housing Opportunity.
       </div>
     </div>
   </section>
@@ -1222,7 +1215,6 @@ const MONEY = ["preAmount","targetPayment"];
 function collect(){
   const fd = new FormData(form), data = {};
   for (const [k,v] of fd.entries()){ if (data[k]) data[k] = [].concat(data[k], v); else data[k] = v; }
-  if (Array.isArray(data.tour)) data.tour = data.tour.join("; ");
   data.consent = form.consent.checked ? "Yes" : "No";
   data._template = "table";
   data._cc = "vienna.sprenkel@dreamteam.homes";
