@@ -825,6 +825,14 @@
     .vm-menu > li.vm-search-li { margin-left: 0; }
     .vm-menu > li > a.vm-search { justify-content: flex-start; gap: 10px; }
   }
+  /* ---------- Showing Photo of the Month ---------- */
+  .pom-grid { display: grid; grid-template-columns: minmax(0, 380px) 1fr; gap: 48px; align-items: center; }
+  .pom-photo { margin: 0; background: var(--card-bg, #fff); padding: 12px; border: 1px solid var(--line); box-shadow: 0 12px 30px rgba(0,0,0,0.10); transform: rotate(-1.5deg); }
+  .pom-photo img { display: block; width: 100%; height: auto; }
+  .pom-text h2 { margin: 10px 0 14px; }
+  .pom-text p { color: var(--basalt); max-width: 520px; }
+  .pom-cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+  @media (max-width: 760px) { .pom-grid { grid-template-columns: 1fr; gap: 28px; } .pom-photo { max-width: 320px; } }
 </style>
 </head>
 <body>
@@ -929,6 +937,25 @@
         </a>
       </div>
       <div class="listings-all"><a class="btn btn-red" href="https://www.homesinpacificnorthwest.com/" target="_blank" rel="noopener">Search all Spokane-area homes</a></div>
+    </div>
+  </section>
+
+  <section class="block section-alt photo-month" id="photo-of-the-month">
+    <div class="wrap">
+      <div class="pom-grid">
+        <figure class="pom-photo">
+          <img loading="lazy" src="images/showing-photo-of-the-month.jpg" alt="An old-fashioned doll in a green cape standing in an attic crawlspace, found during a Spokane home showing" width="1080" height="1440">
+        </figure>
+        <div class="pom-text">
+          <div class="eyebrow">Showing Photo of the Month &middot; December 2026</div>
+          <h2>Leave the ghosts at someone else&rsquo;s home!</h2>
+          <p>Every showing has a surprise. This one was waiting for us in the attic crawlspace. Every home has a story, and I&rsquo;ll help you find the one that&rsquo;s right for yours (no ghosts included).</p>
+          <div class="pom-cta">
+            <a class="btn btn-red" href="https://www.homesinpacificnorthwest.com/" target="_blank" rel="noopener">Search homes for sale</a>
+            <a class="btn btn-outline" href="tel:5092902069">Schedule a showing</a>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
