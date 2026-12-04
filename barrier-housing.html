@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XC384M7NN6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XC384M7NN6');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rental Barrier Housing in Spokane | Second-Chance Rentals | Vienna Sprenkel</title>
@@ -1173,7 +1181,7 @@ form.addEventListener("submit", async (e) => {
   const data = collect(); btn.disabled = true; btn.textContent = "Sending…";
   try{
     const res = await fetch(FORM_ENDPOINT, {method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body:JSON.stringify(data)});
-    if (!res.ok) throw new Error(res.status); showDone(data);
+    if (!res.ok) throw new Error(res.status); if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'barrier_housing_request' }); showDone(data);
   }catch(err){ errEl.textContent = "That didn't go through. Check your connection and try again, or call or text Vienna at (509) 290-2069."; }
   finally{ btn.disabled = false; btn.textContent = "Send to Vienna"; }
 });

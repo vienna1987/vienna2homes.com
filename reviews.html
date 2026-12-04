@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XC384M7NN6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XC384M7NN6');
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Client Reviews | Vienna Sprenkel, Spokane Realtor</title>
@@ -527,7 +535,7 @@ $("reviewForm").addEventListener("submit", async e => {
       headers: { "Content-Type": "application/json", "Accept": "application/json" },
       body: JSON.stringify({ ...data, _subject: `New review from ${data.name} (${data.rating}★)` })
     });
-    if (!res.ok) throw new Error();
+    if (!res.ok) throw new Error(); if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'review_submitted' });
     e.target.reset();
     $("ratingText").textContent = ""; $("charCount").textContent = "0 / 1500";
     showStatus("Thank you so much! Your review was received and will appear here once it's posted.", true);

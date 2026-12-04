@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XC384M7NN6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XC384M7NN6');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Start Your Offer on a Spokane Home | Vienna Sprenkel</title>
@@ -344,7 +352,7 @@ form.addEventListener("submit", async (e) => {
   btn.disabled = true; btn.textContent = "Sending…";
   try{
     const res = await fetch(FORM_ENDPOINT, {method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body:JSON.stringify(data)});
-    if (!res.ok) throw new Error(res.status);
+    if (!res.ok) throw new Error(res.status); if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'buyer_offer_intake' });
     showDone(data, false);
   }catch(err){
     errEl.textContent = "That didn't go through. Check your connection and try again, or call or text Vienna directly.";
