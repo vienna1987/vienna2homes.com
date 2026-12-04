@@ -774,6 +774,47 @@
     .footer-logos { gap: 20px; }
   }
 </style>
+<style>
+  /* ===== Grouped site menu ===== */
+  .vm-nav { --vm-ink: var(--ink, var(--dt-ink, #0D2B30)); --vm-accent: var(--red, var(--dt-red, #0E8CA8)); --vm-bg: var(--paper, var(--dt-paper, #FFFFFF)); --vm-line: var(--line, var(--dt-line, #DCE9EB)); --vm-muted: var(--basalt, var(--dt-basalt, #4F6E75));
+    order: 3; width: 100%; font-size: .92rem; position: relative; }
+  .vm-nav ul { list-style: none; margin: 0; padding: 0; }
+  .vm-toggle { display: none; }
+  .vm-menu { display: flex; align-items: center; gap: 4px 30px; flex-wrap: wrap; }
+  .vm-menu > li { position: relative; }
+  .vm-menu > li > a, .vm-top { font: inherit; font-weight: 500; color: var(--vm-ink); opacity: .78; background: none; border: 0; border-bottom: 2px solid transparent; padding: 6px 0 4px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .vm-top::after { content: ""; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); opacity: .7; }
+  .vm-menu > li > a:hover, .vm-top:hover, .vm-group:focus-within .vm-top, .vm-group[data-open] .vm-top { opacity: 1; }
+  .vm-menu > li > a.vm-active, .vm-top.vm-active { opacity: 1; font-weight: 600; border-bottom-color: var(--vm-accent); }
+  .vm-sub { position: absolute; left: -18px; top: 100%; padding-top: 10px; display: none; z-index: 50; }
+  .vm-sub ul { background: var(--vm-bg); border: 1px solid var(--vm-line); border-top: 3px solid var(--vm-accent); box-shadow: 0 14px 32px rgba(0,0,0,.12); min-width: 270px; padding: 8px 0; }
+  .vm-sub a { display: block; padding: 9px 18px; color: var(--vm-ink); text-decoration: none; white-space: nowrap; }
+  .vm-sub a:hover, .vm-sub a:focus { background: rgba(14,140,168,.08); color: var(--vm-accent); outline: none; }
+  .vm-sub a.vm-active { font-weight: 600; color: var(--vm-accent); }
+  .vm-group:hover .vm-sub, .vm-group:focus-within .vm-sub, .vm-group[data-open] .vm-sub { display: block; }
+  .vm-menu > li.vm-search-li { margin-left: auto; }
+  .vm-menu > li > a.vm-search { opacity: 1; color: var(--vm-accent); font-weight: 600; }
+  .vm-menu > li > a.vm-search::before { content: ""; width: 11px; height: 11px; border: 2px solid currentColor; border-radius: 50%; box-sizing: border-box; margin-right: 2px; }
+  @media (max-width: 760px) {
+    .vm-nav { padding-top: 10px; border-top: 1px solid var(--vm-line); }
+    .vm-toggle { display: inline-flex; align-items: center; gap: 10px; font: inherit; font-weight: 600; color: var(--vm-ink); background: none; border: 1px solid var(--vm-line); border-radius: 3px; padding: 8px 14px; cursor: pointer; }
+    .vm-toggle span, .vm-toggle span::before, .vm-toggle span::after { display: block; width: 16px; height: 2px; background: currentColor; position: relative; }
+    .vm-toggle span::before, .vm-toggle span::after { content: ""; position: absolute; left: 0; }
+    .vm-toggle span::before { top: -5px; } .vm-toggle span::after { top: 5px; }
+    .vm-menu { display: none; flex-direction: column; align-items: stretch; gap: 0; margin-top: 10px; }
+    .vm-nav.vm-open .vm-menu { display: flex; }
+    .vm-menu > li { border-bottom: 1px solid var(--vm-line); }
+    .vm-menu > li > a, .vm-top { width: 100%; padding: 12px 2px; justify-content: space-between; border-bottom: 0; font-size: 1rem; }
+    .vm-menu > li > a.vm-active, .vm-top.vm-active { border-bottom: 0; color: var(--vm-accent); }
+    .vm-sub, .vm-group:hover .vm-sub { position: static; padding: 0 0 8px; display: none; }
+    .vm-group[data-open] .vm-sub { display: block; }
+    .vm-group[data-open] .vm-top::after { transform: rotate(-135deg) translateY(-2px); }
+    .vm-sub ul { border: 0; box-shadow: none; min-width: 0; padding: 0; background: none; }
+    .vm-sub a { padding: 9px 14px; white-space: normal; }
+    .vm-menu > li.vm-search-li { margin-left: 0; }
+    .vm-menu > li > a.vm-search { justify-content: flex-start; gap: 10px; }
+  }
+</style>
 </head>
 <body>
 <header class="site">
@@ -785,24 +826,39 @@
         <div class="brandname">Vienna Sprenkel<small>REALTOR&reg; &middot; Amplify Real Estate Services</small></div>
       </a>
     </div>
-    <nav class="primary">
-      <a href="index.html">Home</a>
-      <a href="about-me.html">About Me</a>
-      <a href="buyers.html">Buyers</a>
-      <a href="sellers.html" class="active">Sellers</a>
-      <a href="current-listings.html">Current Listings</a>
-      <a href="rentals.html">Rentals</a>
-      <a href="barrier-housing.html">Rental Barrier Housing</a>
-      <a href="neighborhoods.html">Spokane Neighborhoods</a>
-      <a href="house-hack-duplex.html">House Hack a Duplex</a>
-      <a href="https://www.homesinpacificnorthwest.com/" target="_blank" rel="noopener">View Homes</a>
-      <a href="repair-negotiation.html">Repair Negotiation &amp; Contractors</a>
-      <a href="winning-team.html">Winning Team</a>
-      <span class="nav-break" aria-hidden="true"></span>
-      <a href="reviews.html">Client Reviews</a>
-      <a href="buyer-intake-form.html">Found a home? Start your offer</a>
-      <a href="seller-cma-form.html">What's my home worth? Free CMA</a>
-    </nav>
+    <nav class="vm-nav" aria-label="Main">
+  <button class="vm-toggle" type="button" aria-expanded="false" aria-controls="vm-menu"><span></span>Menu</button>
+  <ul class="vm-menu" id="vm-menu">
+    <li><a href="index.html">Home</a></li>
+    <li class="vm-group"><button class="vm-top" type="button" aria-expanded="false">Buy</button>
+      <div class="vm-sub"><ul>
+        <li><a href="buyers.html">Buying a Home</a></li>
+        <li><a href="https://www.homesinpacificnorthwest.com/" target="_blank" rel="noopener">Search Homes for Sale</a></li>
+        <li><a href="house-hack-duplex.html">House Hack a Duplex</a></li>
+        <li><a href="neighborhoods.html">Spokane Neighborhoods</a></li>
+        <li><a href="buyer-intake-form.html">Found a Home? Start Your Offer</a></li>
+      </ul></div></li>
+    <li class="vm-group"><button class="vm-top vm-active" type="button" aria-expanded="false">Sell</button>
+      <div class="vm-sub"><ul>
+        <li><a href="sellers.html" class="vm-active" aria-current="page">Selling Your Home</a></li>
+        <li><a href="seller-cma-form.html">What's My Home Worth? Free CMA</a></li>
+        <li><a href="current-listings.html">Current Listings</a></li>
+        <li><a href="repair-negotiation.html">Repair Negotiation &amp; Contractors</a></li>
+      </ul></div></li>
+    <li class="vm-group"><button class="vm-top" type="button" aria-expanded="false">Rent</button>
+      <div class="vm-sub"><ul>
+        <li><a href="rentals.html">Rentals &amp; Rental Request</a></li>
+        <li><a href="barrier-housing.html">Rental Barrier Housing</a></li>
+      </ul></div></li>
+    <li class="vm-group"><button class="vm-top" type="button" aria-expanded="false">About</button>
+      <div class="vm-sub"><ul>
+        <li><a href="about-me.html">About Me</a></li>
+        <li><a href="winning-team.html">Winning Team</a></li>
+        <li><a href="reviews.html">Client Reviews</a></li>
+      </ul></div></li>
+    <li class="vm-search-li"><a class="vm-search" href="https://www.homesinpacificnorthwest.com/" target="_blank" rel="noopener">Search Homes</a></li>
+  </ul>
+</nav>
     <a class="btn btn-red header-cta" href="tel:5092902069">Call (509) 290-2069</a>
   </div>
 </header>
@@ -911,5 +967,20 @@
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  var nav = document.querySelector(".vm-nav"); if (!nav) return;
+  var toggle = nav.querySelector(".vm-toggle");
+  toggle.addEventListener("click", function(){ var o = nav.classList.toggle("vm-open"); toggle.setAttribute("aria-expanded", o); });
+  var groups = nav.querySelectorAll(".vm-group");
+  function closeAll(except){ groups.forEach(function(g){ if (g !== except){ g.removeAttribute("data-open"); g.querySelector(".vm-top").setAttribute("aria-expanded","false"); } }); }
+  groups.forEach(function(g){
+    var b = g.querySelector(".vm-top");
+    b.addEventListener("click", function(e){ e.stopPropagation(); var open = !g.hasAttribute("data-open"); closeAll(g); if (open){ g.setAttribute("data-open",""); } else { g.removeAttribute("data-open"); } b.setAttribute("aria-expanded", open); });
+  });
+  document.addEventListener("click", function(e){ if (!nav.contains(e.target)) closeAll(null); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeAll(null); });
+})();
+</script>
 </body>
 </html>
