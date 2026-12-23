@@ -644,6 +644,10 @@
     color: rgba(255,255,255,0.9);
     padding: 72px 0 32px;
   }
+  .contact-grid > * { min-width: 0; }
+  @media (max-width: 760px) { main .btn { white-space: normal !important; } }
+  .contact-row { flex-wrap: wrap; }
+  .contact-row > * { min-width: 0; overflow-wrap: anywhere; }
   .contact-grid {
     display: grid;
     grid-template-columns: 1.1fr 1fr;
@@ -825,7 +829,7 @@
   .dpa-big { display: block; font-family: 'Fraunces', Georgia, serif; font-size: 2rem; line-height: 1.2; }
   .dpa-h3 { margin-top: 40px; }
   .dpa-h3 + .dpa-cols { margin-top: 16px; }
-  .dpa-table { overflow-x: auto; margin-top: 36px; border: 1px solid var(--line); background: var(--card-bg); }
+  .dpa-table { position: relative; overflow-x: auto; margin-top: 36px; border: 1px solid var(--line); background: var(--card-bg); }
   .dpa-table table { width: 100%; border-collapse: collapse; font-size: .94rem; line-height: 1.45; }
   .dpa-table caption { text-align: left; padding: 14px 16px; font-weight: 700; }
   .dpa-table th, .dpa-table td { text-align: left; vertical-align: top; padding: 12px 16px; border-top: 1px solid var(--line); min-width: 120px; }
@@ -919,7 +923,7 @@
   <div class="page-header">
     <div class="wrap">
       <div class="eyebrow">Washington State Programs</div>
-      <h1>Down Payment Assistance</h1>
+      <h1>Down Payment Assistance in Spokane, WA</h1>
       <p>You may not need 20% down. Here's the state help available to Spokane-area homebuyers.</p>
     </div>
   </div>
@@ -1034,6 +1038,7 @@
         <div class="dpa-cta">
           <a class="btn btn-red" href="tel:5092902069">Call (509) 290-2069</a>
           <a class="btn btn-red" href="buyers.html">Buying a Home</a>
+          <a class="btn btn-red" href="neighborhoods.html">Spokane Neighborhoods</a>
         </div>
       </div>
     </div>

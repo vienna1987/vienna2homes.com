@@ -644,6 +644,10 @@
     color: rgba(255,255,255,0.9);
     padding: 72px 0 32px;
   }
+  .contact-grid > * { min-width: 0; }
+  @media (max-width: 760px) { main .btn { white-space: normal !important; } }
+  .contact-row { flex-wrap: wrap; }
+  .contact-row > * { min-width: 0; overflow-wrap: anywhere; }
   .contact-grid {
     display: grid;
     grid-template-columns: 1.1fr 1fr;
@@ -843,7 +847,8 @@
   .hr-graphic img { display: block; width: 100%; height: auto; }
   .hr-graphic figcaption { font-weight: 600; }
   .hr-pdf { font-weight: 600; margin-top: 18px; }
-  @media (max-width: 960px) { .hr-ce, .hr-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 960px) { .hr-ce, .hr-grid { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 480px) { .hr-card li { flex-wrap: wrap; gap: 4px 14px; } }
 </style>
 <style>
   /* ===== Footer social links ===== */

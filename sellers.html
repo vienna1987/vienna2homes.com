@@ -644,6 +644,10 @@
     color: rgba(255,255,255,0.9);
     padding: 72px 0 32px;
   }
+  .contact-grid > * { min-width: 0; }
+  @media (max-width: 760px) { main .btn { white-space: normal !important; } }
+  .contact-row { flex-wrap: wrap; }
+  .contact-row > * { min-width: 0; overflow-wrap: anywhere; }
   .contact-grid {
     display: grid;
     grid-template-columns: 1.1fr 1fr;
@@ -886,7 +890,7 @@
   <div class="page-header">
     <div class="wrap">
       <div class="eyebrow">For Sellers</div>
-      <h1>Sellers</h1>
+      <h1>Sell Your Home in Spokane, WA</h1>
       <p>Pricing, preparing, and negotiating your property to a strong closing.</p>
     </div>
   </div>
@@ -935,6 +939,32 @@
           <h3>Negotiation through closing</h3>
           <p>Firm repair negotiations that protect your bottom line &mdash; see how on the <a href="repair-negotiation.html">Repair Negotiation &amp; Contractor Selection</a> page.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block section-alt" id="keep-exploring">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Keep Exploring</div>
+        <h2>More help for Spokane home sellers.</h2>
+      </div>
+      <div class="explore-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));">
+        <a class="explore-card" href="repair-negotiation.html">
+          <span class="eyebrow">Repairs</span>
+          <h3>Repair negotiation &amp; contractors</h3>
+          <p>How two real deals stayed on track after inspection.</p>
+        </a>
+        <a class="explore-card" href="winning-team.html">
+          <span class="eyebrow">The team</span>
+          <h3>Who&rsquo;s behind your sale</h3>
+          <p>The people Vienna coordinates so nothing falls through the cracks.</p>
+        </a>
+        <a class="explore-card" href="reviews.html">
+          <span class="eyebrow">Reviews</span>
+          <h3>What clients say</h3>
+          <p>Read what past buyers and sellers have shared.</p>
+        </a>
       </div>
     </div>
   </section>

@@ -644,6 +644,10 @@
     color: rgba(255,255,255,0.9);
     padding: 72px 0 32px;
   }
+  .contact-grid > * { min-width: 0; }
+  @media (max-width: 760px) { main .btn { white-space: normal !important; } }
+  .contact-row { flex-wrap: wrap; }
+  .contact-row > * { min-width: 0; overflow-wrap: anywhere; }
   .contact-grid {
     display: grid;
     grid-template-columns: 1.1fr 1fr;
@@ -1027,6 +1031,32 @@
       </div>
     </div>
   </section>
+  <section class="block section-alt" id="keep-exploring">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Keep Exploring</div>
+        <h2>Ready to look for a home in Spokane?</h2>
+      </div>
+      <div class="explore-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));">
+        <a class="explore-card" href="buyers.html">
+          <span class="eyebrow">Buying</span>
+          <h3>Buying a home in Spokane</h3>
+          <p>How it works, from first budget talk to closing day.</p>
+        </a>
+        <a class="explore-card" href="down-payment-assistance.html">
+          <span class="eyebrow">Financing</span>
+          <h3>Down payment assistance in Spokane</h3>
+          <p>State programs, income limits and amounts, side by side.</p>
+        </a>
+        <a class="explore-card" href="dream-home-intake.html">
+          <span class="eyebrow">Home search</span>
+          <h3>Dream home wish list</h3>
+          <p>Tell me what you want and where, and I&rsquo;ll set up a search.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
 </main>
 <footer class="site" id="contact">
   <div class="wrap">

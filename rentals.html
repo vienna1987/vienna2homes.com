@@ -644,6 +644,10 @@
     color: rgba(255,255,255,0.9);
     padding: 72px 0 32px;
   }
+  .contact-grid > * { min-width: 0; }
+  @media (max-width: 760px) { main .btn { white-space: normal !important; } }
+  .contact-row { flex-wrap: wrap; }
+  .contact-row > * { min-width: 0; overflow-wrap: anywhere; }
   .contact-grid {
     display: grid;
     grid-template-columns: 1.1fr 1fr;
@@ -982,7 +986,7 @@
   <div class="page-header">
     <div class="wrap">
       <div class="eyebrow">Landlords &amp; Renters &middot; Spokane County</div>
-      <h1>Rentals</h1>
+      <h1>Spokane Rentals and Rental Help</h1>
       <p>Owning or renting out a home in the Spokane area? These are the local professionals I trust for landlord-tenant law, rental taxes and landlord insurance.</p>
       <p style="margin-top:22px;"><a class="btn btn-red" href="#request">Looking for a rental? Request one &rarr;</a></p>
     </div>
