@@ -11,13 +11,13 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spokane Neighborhoods — Vienna Sprenkel</title>
-<meta name="description" content="All 29 official Spokane, WA neighborhoods organized by City Council district, plus popular area names like Kendall Yards, the South Hill and the Perry District.">
+<title>Spokane Neighborhoods Guide: All 29 Areas, Homes &amp; Parks</title>
+<meta name="description" content="A guide to all 29 Spokane, WA neighborhoods: home styles, parks, history and official maps, plus guides to the South Hill, Hillyard and Five Mile Prairie.">
 <link rel="canonical" href="https://vienna2homes.com/neighborhoods.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vienna Sprenkel, REALTOR®">
-<meta property="og:title" content="Spokane Neighborhoods — Vienna Sprenkel">
-<meta property="og:description" content="All 29 official Spokane, WA neighborhoods organized by City Council district, plus popular area names like Kendall Yards, the South Hill and the Perry District.">
+<meta property="og:title" content="Spokane Neighborhoods Guide: All 29 Areas, Homes &amp; Parks">
+<meta property="og:description" content="A guide to all 29 Spokane, WA neighborhoods: home styles, parks, history and official maps, plus guides to the South Hill, Hillyard and Five Mile Prairie.">
 <meta property="og:url" content="https://vienna2homes.com/neighborhoods.html">
 <meta property="og:image" content="https://vienna2homes.com/images/vienna-sprenkel-spokane-realtor.jpg">
 <meta name="twitter:card" content="summary">
@@ -864,6 +864,20 @@
   .vm-social a:hover, .vm-social a:focus { background: rgba(255,255,255,.12); }
   .vm-social svg { width: 18px; height: 18px; flex-shrink: 0; }
 </style>
+<style>
+  .ng-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 20px; }
+  .ng-item { border: 1px solid var(--line); border-top: 3px solid var(--red); background: var(--card-bg); padding: 24px; border-radius: 2px; scroll-margin-top: 20px; }
+  .ng-item h3 { font-size: 1.25rem; margin-bottom: 8px; }
+  .ng-item p { margin: 0 0 10px; }
+  .ng-links { font-size: .94rem; }
+  .ng-links a, .ng-body a, .nb-district li a { color: var(--red-dark); }
+  .ng-body { max-width: 780px; }
+  .ng-body h2 { margin: 44px 0 12px; font-size: 1.7rem; }
+  .ng-body h2:first-child { margin-top: 0; }
+  .ng-body li { margin-bottom: 8px; }
+  .ng-dh { margin: 44px 0 18px; font-size: 1.5rem; }
+  .ng-dh:first-of-type { margin-top: 0; }
+</style>
 </head>
 <body>
 <header class="site">
@@ -927,8 +941,8 @@
   <div class="page-header">
     <div class="wrap">
       <div class="eyebrow">Spokane, Washington</div>
-      <h1>Spokane's 29 Official Neighborhoods</h1>
-      <p>Every neighborhood recognized by the City of Spokane, grouped by City Council district. Each one has its own volunteer neighborhood council.</p>
+      <h1>Spokane Neighborhoods Guide</h1>
+      <p>Home styles, parks and history for all 29 official neighborhoods, with links to City maps so you can explore each one.</p>
     </div>
   </div>
   <section class="block">
@@ -947,56 +961,248 @@
         <div class="eyebrow">By District</div>
         <h2>Neighborhoods by City Council district.</h2>
       </div>
-      <p class="nb-note">Arranged roughly by where each district sits on the map, north at the top.</p>
+      <p class="nb-note">Arranged roughly by where each district sits on the map, north at the top. Tap a name to jump to its description.</p>
       <div class="nb-grid">
         <div class="nb-district nb-d3">
           <h3>District 3 &middot; 10 <small>Northwest</small></h3>
           <ul>
-            <li>Audubon-Downriver</li>
-            <li>Balboa / South Indian Trail</li>
-            <li>Browne's Addition</li>
-            <li>Emerson / Garfield</li>
-            <li>Five Mile Prairie</li>
-            <li>North Hill</li>
-            <li>North Indian Trail</li>
-            <li>Northwest</li>
-            <li>Peaceful Valley</li>
-            <li>West Central</li>
+            <li><a href="#audubon-downriver">Audubon-Downriver</a></li>
+            <li><a href="#balboa-south-indian-trail">Balboa / South Indian Trail</a></li>
+            <li><a href="#brownes-addition">Browne's Addition</a></li>
+            <li><a href="#emerson-garfield">Emerson / Garfield</a></li>
+            <li><a href="#five-mile-prairie">Five Mile Prairie</a></li>
+            <li><a href="#north-hill">North Hill</a></li>
+            <li><a href="#north-indian-trail">North Indian Trail</a></li>
+            <li><a href="#northwest">Northwest</a></li>
+            <li><a href="#peaceful-valley">Peaceful Valley</a></li>
+            <li><a href="#west-central">West Central</a></li>
           </ul>
         </div>
         <div class="nb-district nb-d1">
           <h3>District 1 &middot; 9 <small>Northeast</small></h3>
           <ul>
-            <li>Bemiss</li>
-            <li>Chief Garry Park</li>
-            <li>Hillyard</li>
-            <li>Logan</li>
-            <li>Minnehaha</li>
-            <li>Nevada Heights <span class="nb-tag">New 2016</span></li>
-            <li>Riverside</li>
-            <li>Shiloh Hills <span class="nb-tag">New 2016</span></li>
-            <li>Whitman</li>
+            <li><a href="#bemiss">Bemiss</a></li>
+            <li><a href="#chief-garry-park">Chief Garry Park</a></li>
+            <li><a href="#hillyard">Hillyard</a></li>
+            <li><a href="#logan">Logan</a></li>
+            <li><a href="#minnehaha">Minnehaha</a></li>
+            <li><a href="#nevada-heights">Nevada Heights</a> <span class="nb-tag">New 2016</span></li>
+            <li><a href="#riverside">Riverside</a></li>
+            <li><a href="#shiloh-hills">Shiloh Hills</a> <span class="nb-tag">New 2016</span></li>
+            <li><a href="#whitman">Whitman</a></li>
           </ul>
         </div>
         <div class="nb-district nb-d2 full">
           <h3>District 2 &middot; 10 <small>South</small></h3>
           <ul>
-            <li>Cliff / Cannon</li>
-            <li>Comstock</li>
-            <li>East Central</li>
-            <li>Grandview / Thorpe</li>
-            <li>Latah / Hangman</li>
-            <li>Lincoln Heights</li>
-            <li>Manito / Cannon Hill</li>
-            <li>Rockwood</li>
-            <li>Southgate</li>
-            <li>West Hills</li>
+            <li><a href="#cliff-cannon">Cliff / Cannon</a></li>
+            <li><a href="#comstock">Comstock</a></li>
+            <li><a href="#east-central">East Central</a></li>
+            <li><a href="#grandview-thorpe">Grandview / Thorpe</a></li>
+            <li><a href="#latah-hangman">Latah / Hangman</a></li>
+            <li><a href="#lincoln-heights">Lincoln Heights</a></li>
+            <li><a href="#manito-cannon-hill">Manito / Cannon Hill</a></li>
+            <li><a href="#rockwood">Rockwood</a></li>
+            <li><a href="#southgate">Southgate</a></li>
+            <li><a href="#west-hills">West Hills</a></li>
           </ul>
         </div>
       </div>
     </div>
   </section>
-  <section class="block">
+  <section class="block" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">The Guide</div>
+        <h2>What you&rsquo;ll find in each neighborhood.</h2>
+        <p style="margin-top:16px;">Want more depth? Read my guides to the <a href="south-hill.html">South Hill</a>, <a href="hillyard.html">Hillyard</a> and <a href="five-mile-prairie.html">Five Mile Prairie</a>.</p>
+      </div>
+      <h2 class="ng-dh">Northwest Spokane neighborhoods (District 3)</h2>
+      <div class="ng-list">
+        <article class="ng-item" id="audubon-downriver">
+          <h3>Audubon-Downriver</h3>
+          <p>Brick, ranch and cottage-style homes on shaded, mostly flat streets between Wellesley Avenue and the Spokane River bluff. Audubon Park covers 33 acres, and Downriver Golf Course sits on the west side next to Riverside State Park.</p>
+          <p><strong>Parks:</strong> Audubon, Downriver, Drumheller Springs, Shadle and Webster parks</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/golf/downriver/" target="_blank" rel="noopener">Downriver Golf Course</a> &middot; <a href="https://parks.wa.gov/find-parks/state-parks/riverside-state-park" target="_blank" rel="noopener">Riverside State Park</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/audubon-downriver/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="balboa-south-indian-trail">
+          <h3>Balboa / South Indian Trail</h3>
+          <p>Set between two bluffs north of Francis Avenue, below Five Mile Prairie. Most of it was built on a single 1883 homestead, and the City annexed it in stages from 1956 to 1966.</p>
+          <p><strong>Parks:</strong> Wyakin and North Indian Trail parks</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/neighborhoods/councils/balboa-south-indian-trail/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="brownes-addition">
+          <h3>Browne&rsquo;s Addition</h3>
+          <p>One of Spokane&rsquo;s oldest neighborhoods, just west of downtown. You&rsquo;ll see Queen Anne, Craftsman, Tudor Revival and Mission Revival homes, mostly from 1880 to 1930, beside apartments and condos. Coeur d&rsquo;Alene Park became the city&rsquo;s first park in 1891.</p>
+          <p><strong>Parks:</strong> Coeur d&rsquo;Alene Park</p>
+          <p class="ng-links"><a href="https://properties.historicspokane.org/district/?DistrictID=18" target="_blank" rel="noopener">Historic district</a> &middot; <a href="https://www.northwestmuseum.org/" target="_blank" rel="noopener">Northwest Museum of Arts &amp; Culture</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/brownes-addition/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="emerson-garfield">
+          <h3>Emerson / Garfield</h3>
+          <p>Early-1900s Queen Anne, bungalow and classic box homes north of the river, many of them around Corbin Park. The park was a racetrack until 1899.</p>
+          <p><strong>Parks:</strong> Corbin and Emerson parks</p>
+          <p class="ng-links"><a href="https://properties.historicspokane.org/district/?DistrictID=16" target="_blank" rel="noopener">Corbin Park Historic District</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/emerson-garfield/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="five-mile-prairie">
+          <h3>Five Mile Prairie</h3>
+          <p>A high mesa on the north edge of the city, with newer subdivisions, some larger lots and a few remaining farmsteads. Homes along the rim can have wide city views.</p>
+          <p><strong>Parks:</strong> Sky Prairie Park (24 acres)</p>
+          <p class="ng-links"><a href="five-mile-prairie.html">Read my Five Mile Prairie guide</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/five-mile-prairie/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="north-hill">
+          <h3>North Hill</h3>
+          <p>Home of the Garland business district, which began in 1910. Craftsman bungalows, Tudors and farmhouses line the old streetcar routes, with 1950s&ndash;1970s homes and low-rise apartments farther north. Many blocks have alleys.</p>
+          <p><strong>Parks:</strong> B.A. Clark, Franklin and Ruth parks</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/neighborhoods/councils/north-hill/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="north-indian-trail">
+          <h3>North Indian Trail</h3>
+          <p>Spokane&rsquo;s northwest corner. Single-family building took off in the 1970s, so most homes are newer, often on larger lots, with some duplexes, apartments and condos. The western edge overlooks the Spokane River gorge.</p>
+          <p><strong>Parks:</strong> Meadowglen and Pacific parks</p>
+          <p class="ng-links"><a href="https://parks.wa.gov/find-parks/state-parks/riverside-state-park" target="_blank" rel="noopener">Riverside State Park</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/north-indian-trail/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="northwest">
+          <h3>Northwest</h3>
+          <p>Ranch, brick and cottage homes on hilly, tree-lined streets between Francis and Wellesley avenues. The Dwight Merkel Sports Complex is here.</p>
+          <p><strong>Parks:</strong> Carson, Loma Vista, Shadle and Westgate parks</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/neighborhoods/councils/northwest/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="peaceful-valley">
+          <h3>Peaceful Valley</h3>
+          <p>Spokane&rsquo;s smallest neighborhood, tucked along the river below downtown. Lots were laid out just 25 feet wide, so you&rsquo;ll find small early houses next to newer infill homes.</p>
+          <p><strong>Parks:</strong> Glover Field Park</p>
+          <p class="ng-links"><a href="https://properties.historicspokane.org/district/?DistrictID=30" target="_blank" rel="noopener">Peaceful Valley Historic District</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/peaceful-valley/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="west-central">
+          <h3>West Central</h3>
+          <p>Queen Anne, Craftsman, bungalow and cottage homes in a bend of the Spokane River, which forms most of its border. The Spokane County Courthouse and Kendall Yards are both here, and the Centennial Trail follows the bluff.</p>
+          <p><strong>Parks:</strong> A.M. Cannon, Dutch Jake&rsquo;s, High Bridge and Skeet-So-Mish parks</p>
+          <p class="ng-links"><a href="https://properties.historicspokane.org/district/?DistrictID=27" target="_blank" rel="noopener">Nettleton&rsquo;s Addition Historic District</a> &middot; <a href="https://spokanecentennialtrail.org/" target="_blank" rel="noopener">Centennial Trail</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/west-central/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+      </div>
+      <h2 class="ng-dh">Northeast Spokane neighborhoods (District 1)</h2>
+      <div class="ng-list">
+        <article class="ng-item" id="bemiss">
+          <h3>Bemiss</h3>
+          <p>Craftsman homes and tidy bungalows on a simple street grid, laid out along one of the city&rsquo;s early streetcar lines. Rogers High School, built in 1932, still has its Art Deco exterior.</p>
+          <p><strong>Parks:</strong> Hays and Courtland parks</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/neighborhoods/councils/bemiss/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="chief-garry-park">
+          <h3>Chief Garry Park</h3>
+          <p>Most homes south of Mission Avenue date from 1900 to 1930, with more post-World War II homes to the north. Historic Felts Field airport grew from an aviation field first used in 1913.</p>
+          <p><strong>Parks:</strong> Chief Garry, Parkwater and Stone parks</p>
+          <p class="ng-links"><a href="https://properties.historicspokane.org/district/?DistrictID=21" target="_blank" rel="noopener">Felts Field Historic District</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/chief-garry-park/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="hillyard">
+          <h3>Hillyard</h3>
+          <p>Once its own railroad town, platted in 1892 and annexed to Spokane in 1924. Market Street is still the heart of its historic business district.</p>
+          <p><strong>Parks:</strong> Harmon, Hillyard, James J. Hill, Loren Kondo, St. Patrick&rsquo;s and Wildhorse parks</p>
+          <p class="ng-links"><a href="hillyard.html">Read my Hillyard guide</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/hillyard/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="logan">
+          <h3>Logan</h3>
+          <p>Early-1900s Queen Anne and Craftsman homes mixed with other housing types around Gonzaga University, just northeast of downtown.</p>
+          <p><strong>Parks:</strong> Foothills, Logan Peace and Mission parks</p>
+          <p class="ng-links"><a href="https://properties.historicspokane.org/district/?DistrictID=26" target="_blank" rel="noopener">Mission Avenue Historic District</a> &middot; <a href="https://www.gonzaga.edu/" target="_blank" rel="noopener">Gonzaga University</a> &middot; <a href="https://spokanecentennialtrail.org/" target="_blank" rel="noopener">Centennial Trail</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/logan/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="minnehaha">
+          <h3>Minnehaha</h3>
+          <p>On the northeast side between the river and Beacon Hill. Minnehaha Park sits on the site of an 1890s mineral-spring spa, and Minnehaha Rocks and the Beacon Hill trails are close by.</p>
+          <p><strong>Parks:</strong> Minnehaha Park</p>
+          <p class="ng-links"><a href="https://spokanecentennialtrail.org/" target="_blank" rel="noopener">Centennial Trail</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/minnehaha/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="nevada-heights">
+          <h3>Nevada Heights</h3>
+          <p>Flat, grid-pattern streets between Francis and Euclid avenues. Homes come from every decade since 1900, with most built between 1910 and 1950. NorthTown Mall started here as an early-1950s shopping center.</p>
+          <p><strong>Parks:</strong> Byrne, Glass and Nevada parks</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/neighborhoods/councils/nevada-heights/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="riverside">
+          <h3>Riverside (Downtown)</h3>
+          <p>Downtown Spokane, with condos and apartments near shops, restaurants and the falls. Riverfront Park was created for Expo &rsquo;74, and there are three historic districts.</p>
+          <p><strong>Parks:</strong> North Bank and Riverfront parks</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/riverfrontspokane/" target="_blank" rel="noopener">Riverfront Spokane</a> &middot; <a href="https://properties.historicspokane.org/district/?DistrictID=31" target="_blank" rel="noopener">Riverside Avenue Historic District</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/riverside/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="shiloh-hills">
+          <h3>Shiloh Hills</h3>
+          <p>North of Francis Avenue, with subdivisions, cul-de-sacs and larger apartment communities. The land is flat to the south and hilly toward the Little Spokane River valley. It was annexed in stages from the late 1960s to 2008.</p>
+          <p><strong>Parks:</strong> Friendship (with disc golf) and Hill N&rsquo; Dale parks</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/neighborhoods/councils/shiloh-hills/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="whitman">
+          <h3>Whitman</h3>
+          <p>A compact neighborhood between Wellesley and Francis avenues, known for older Craftsman-style homes and mature street trees.</p>
+          <p><strong>Parks:</strong> Rochester Heights Park</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/neighborhoods/councils/whitman/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+      </div>
+      <h2 class="ng-dh">South Spokane neighborhoods (District 2)</h2>
+      <div class="ng-list">
+        <article class="ng-item" id="cliff-cannon">
+          <h3>Cliff / Cannon</h3>
+          <p>Just uphill from downtown, with large 1900&ndash;1925 homes along the basalt bluff plus smaller older homes, condos and apartments. Cliff Park is built around a volcanic outcrop with city views.</p>
+          <p><strong>Parks:</strong> Cliff, Cowley, Edwidge Woldson and Polly Judd parks</p>
+          <p class="ng-links"><a href="south-hill.html">South Hill guide</a> &middot; <a href="https://properties.historicspokane.org/district/?DistrictID=44" target="_blank" rel="noopener">Cannon Streetcar Suburb Historic District</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/cliff-cannon/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="comstock">
+          <h3>Comstock</h3>
+          <p>Mostly post-World War II homes south of 29th Avenue, from small to very large, with a few from the early 1900s. High Drive and the bluff trails run along the west side.</p>
+          <p><strong>Parks:</strong> Comstock Park</p>
+          <p class="ng-links"><a href="south-hill.html">South Hill guide</a> &middot; <a href="https://www.friendsofthebluff.org/" target="_blank" rel="noopener">South Hill bluff trails</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/comstock/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="east-central">
+          <h3>East Central</h3>
+          <p>Hundreds of smaller homes on 50-foot lots, built from about 1889 to the early 1950s. It includes the South Perry business district.</p>
+          <p><strong>Parks:</strong> Grant, Liberty and Underhill parks</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/neighborhoods/councils/east-central/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="grandview-thorpe">
+          <h3>Grandview / Thorpe</h3>
+          <p>A wooded area above Latah Valley on the southwest side. The Reimer Trolley Trail follows a mile of an old electric railway bed.</p>
+          <p><strong>Parks:</strong> Grandview Park</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/neighborhoods/councils/grandview-thorpe/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="latah-hangman">
+          <h3>Latah / Hangman</h3>
+          <p>A creek valley southwest of downtown. Vinegar Flats has small older homes that grew up around an apple-vinegar plant, while Eagle Ridge and Qualchan are newer hillside developments.</p>
+          <p><strong>Parks:</strong> High Bridge Park, with disc golf</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/golf/qualchan/" target="_blank" rel="noopener">Qualchan Golf Course</a> &middot; <a href="https://www.friendsofthebluff.org/" target="_blank" rel="noopener">South Hill bluff trails</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/latah-hangman/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="lincoln-heights">
+          <h3>Lincoln Heights</h3>
+          <p>Early-1900s Craftsman homes, mid-century ranchers and split-levels. Rock outcrops make for winding streets, and the Lincoln Heights Shopping Center dates to the 1950s.</p>
+          <p><strong>Parks:</strong> Lincoln Park (51 acres) and Thornton Murphy Park</p>
+          <p class="ng-links"><a href="south-hill.html">South Hill guide</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/lincoln-heights/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="manito-cannon-hill">
+          <h3>Manito / Cannon Hill</h3>
+          <p>Mostly early-20th-century homes on short blocks with alleys, around two of the city&rsquo;s best-known parks. Streetcars helped build it between 1888 and 1936.</p>
+          <p><strong>Parks:</strong> Cannon Hill and Manito parks</p>
+          <p class="ng-links"><a href="south-hill.html">South Hill guide</a> &middot; <a href="https://my.spokanecity.org/parks/major/manito/" target="_blank" rel="noopener">Manito Park</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/manito-cannon-hill/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="rockwood">
+          <h3>Rockwood</h3>
+          <p>Curving streets planned by the Olmsted Brothers, with Tudor and Colonial Revival homes along Rockwood Boulevard and bungalows and cottages nearby. The historic district has about 350 homes.</p>
+          <p><strong>Nearby parks:</strong> Close to Manito and Lincoln parks</p>
+          <p class="ng-links"><a href="south-hill.html">South Hill guide</a> &middot; <a href="https://properties.historicspokane.org/district/?DistrictID=32" target="_blank" rel="noopener">Rockwood Historic District</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/rockwood/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="southgate">
+          <h3>Southgate</h3>
+          <p>Former orchard land at the city&rsquo;s southeast edge, now mainly ranch, two-story and multi-level homes with some newer apartments. The Ben Burr Trail uses part of an old railroad bed.</p>
+          <p><strong>Parks:</strong> Ben Burr and Hamblen parks</p>
+          <p class="ng-links"><a href="south-hill.html">South Hill guide</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/southgate/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+        <article class="ng-item" id="west-hills">
+          <h3>West Hills</h3>
+          <p>Hilly, rocky ground west of downtown, near the former Fort George Wright and the Fish Lake Trail. Finch Arboretum covers about 65 acres here.</p>
+          <p><strong>Parks:</strong> Finch Arboretum and Whittier Park</p>
+          <p class="ng-links"><a href="https://my.spokanecity.org/urbanforestry/finch-arboretum/" target="_blank" rel="noopener">Finch Arboretum</a> &middot; <a href="https://my.spokanecity.org/golf/indian-canyon/" target="_blank" rel="noopener">Indian Canyon Golf Course</a> &middot; <a href="https://my.spokanecity.org/neighborhoods/councils/west-hills/" target="_blank" rel="noopener">City page and map</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="block section-alt">
     <div class="wrap">
       <div class="section-head">
         <div class="eyebrow">Good To Know</div>
@@ -1012,7 +1218,7 @@
               <tr><td>Downtown</td><td>Riverside</td></tr>
               <tr><td>Kendall Yards</td><td>West Central</td></tr>
               <tr><td>Sunset Hill</td><td>Grandview/Thorpe &amp; West Hills</td></tr>
-              <tr><td>South Hill</td><td>Several District 2 neighborhoods</td></tr>
+              <tr><td><a href="south-hill.html">South Hill</a></td><td>Several District 2 neighborhoods</td></tr>
               <tr><td>Garland District</td><td>North Hill area</td></tr>
               <tr><td>Perry District</td><td>East Central</td></tr>
               <tr><td>University District</td><td>Near downtown</td></tr>
@@ -1029,6 +1235,24 @@
         <strong>Disclaimer</strong>
         Information on this page is deemed reliable but is not guaranteed. Neighborhood names, districts and boundaries come from public City of Spokane sources and may change at any time. Popular area names are informal, and their boundaries are not officially defined. This page is provided for general reference only and is not a description of any specific property or a statement about the suitability of any area. Buyers should independently verify all information, including boundaries, school assignments, zoning and city services, with the appropriate agencies. Vienna Sprenkel and Amplify Real Estate Services fully support the Fair Housing Act and Equal Housing Opportunity.
       </div>
+    </div>
+  </section>
+  <section class="block" id="resources">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Official Resources</div>
+        <h2>Check the details for yourself.</h2>
+      </div>
+      <ul class="ng-body">
+        <li><a href="https://my.spokanecity.org/neighborhoods/councils/" target="_blank" rel="noopener">City neighborhood councils</a>: boundaries, maps and meetings</li>
+        <li><a href="https://my.spokanecity.org/parks/finder/" target="_blank" rel="noopener">Spokane Park Finder</a>: every city park</li>
+        <li><a href="https://my.spokanecity.org/parks/trails/" target="_blank" rel="noopener">City trails</a>: paths and hiking</li>
+        <li><a href="https://properties.historicspokane.org/district/" target="_blank" rel="noopener">Historic districts</a>: maps and home histories</li>
+        <li><a href="https://cp.spokanecounty.org/scout/map/" target="_blank" rel="noopener">Spokane County SCOUT</a>: look up any parcel</li>
+        <li><a href="https://www.spokanetransit.com/" target="_blank" rel="noopener">Spokane Transit</a>: bus routes</li>
+        <li><a href="https://www.spokaneschools.org/" target="_blank" rel="noopener">Spokane Public Schools</a>: confirm a school by address</li>
+        <li><a href="https://www.mead354.org/" target="_blank" rel="noopener">Mead School District</a>: serves parts of the north side</li>
+      </ul>
     </div>
   </section>
   <section class="block section-alt" id="keep-exploring">
