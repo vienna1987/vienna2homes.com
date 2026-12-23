@@ -19,7 +19,7 @@
 <meta property="og:title" content="Washington Down Payment Assistance Programs | Vienna Sprenkel">
 <meta property="og:description" content="Washington State down payment assistance for Spokane homebuyers: Home Advantage, House Key Opportunity, Covenant Homeownership and more, explained by Vienna Sprenkel, REALTOR&reg;.">
 <meta property="og:url" content="https://vienna2homes.com/down-payment-assistance.html">
-<meta property="og:image" content="https://vienna2homes.com/images/wshfc-down-payment-assistance-infographic.jpg">
+<meta property="og:image" content="https://vienna2homes.com/images/wshfc-down-payment-assistance-infographic-dec-2026.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="images/sparkle.png">
 <style>
@@ -817,13 +817,33 @@
 </style>
 <style>
   .dpa-intro { max-width: 780px; color: var(--basalt); margin-top: 16px; }
-  .dpa-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 40px; }
-  .dpa-card { margin: 0; display: flex; flex-direction: column; gap: 14px; }
-  .dpa-card a.dpa-img { display: block; border: 1px solid var(--line, #DCE9EB); box-shadow: 0 10px 28px rgba(0,0,0,.10); border-radius: 6px; overflow: hidden; }
-  .dpa-card img { display: block; width: 100%; height: auto; }
-  .dpa-card h3 { margin: 4px 0 0; }
-  .dpa-card p { margin: 0; color: var(--basalt); }
-  .dpa-card .dpa-links { font-weight: 600; }
+  .dpa-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; margin-top: 32px; }
+  .dpa-stats { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+  .dpa-box { border: 1px solid var(--line); border-top: 3px solid var(--red); background: var(--card-bg); padding: 22px 24px; border-radius: 2px; }
+  .dpa-box h4 { margin: 0 0 6px; font-size: 1.02rem; }
+  .dpa-box p { margin: 0; color: var(--basalt); }
+  .dpa-big { display: block; font-family: 'Fraunces', Georgia, serif; font-size: 2rem; line-height: 1.2; }
+  .dpa-h3 { margin-top: 40px; }
+  .dpa-h3 + .dpa-cols { margin-top: 16px; }
+  .dpa-table { overflow-x: auto; margin-top: 36px; border: 1px solid var(--line); background: var(--card-bg); }
+  .dpa-table table { width: 100%; border-collapse: collapse; font-size: .94rem; line-height: 1.45; }
+  .dpa-table caption { text-align: left; padding: 14px 16px; font-weight: 700; }
+  .dpa-table th, .dpa-table td { text-align: left; vertical-align: top; padding: 12px 16px; border-top: 1px solid var(--line); min-width: 120px; }
+  .dpa-table thead th { background: var(--black); color: #fff; }
+  .dpa-four { grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
+  @media (max-width: 760px) {
+    .dpa-stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .dpa-stack table, .dpa-stack caption, .dpa-stack tbody, .dpa-stack tr, .dpa-stack tbody th, .dpa-stack td { display: block; }
+    .dpa-stack tbody th { background: var(--paper-2); font-size: 1.02rem; }
+    .dpa-stack td { display: grid; grid-template-columns: 105px 1fr; gap: 12px; padding: 9px 16px; }
+    .dpa-stack td::before { content: attr(data-label); font-weight: 600; color: var(--basalt); }
+  }
+  .dpa-list { margin: 12px 0 0; padding-left: 22px; }
+  .dpa-list li { margin-bottom: 8px; }
+  .dpa-fine { margin: 14px 0 0; font-size: .88rem; color: var(--basalt); max-width: 900px; }
+  .dpa-warn { margin: 32px 0 0; padding: 18px 22px; border-left: 4px solid var(--red); background: var(--paper-2); }
+  .dpa-download { margin: 32px 0 0; }
+  .dpa-download .btn { white-space: normal; }
   .dpa-note { margin-top: 36px; font-size: .9rem; color: var(--basalt); max-width: 900px; }
   .dpa-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
   @media (max-width: 960px) { .dpa-grid { grid-template-columns: 1fr; max-width: 560px; } }
@@ -903,42 +923,108 @@
       <p>You may not need 20% down. Here's the state help available to Spokane-area homebuyers.</p>
     </div>
   </div>
-  <section class="block">
+  <section class="block" id="programs">
     <div class="wrap">
       <div class="section-head">
-        <div class="eyebrow">2026 Guides</div>
-        <h2>Three quick guides to Washington's homebuyer programs.</h2>
-        <p class="dpa-intro">The Washington State Housing Finance Commission (WSHFC) offers home loans that come with down payment and closing cost help, delivered as a second loan with no monthly payment. Tap any guide to open it full size, or download it to share.</p>
+        <div class="eyebrow">2026 Programs</div>
+        <h2>Down payment assistance programs for Spokane buyers.</h2>
+        <p class="dpa-intro"><strong>Little or nothing down is possible in Washington.</strong> Every Washington State Housing Finance Commission (WSHFC) home loan can come with down payment and closing cost help, offered as a second loan with no monthly payment.</p>
       </div>
-      <div class="dpa-grid">
-        <figure class="dpa-card">
-          <a class="dpa-img" href="images/wshfc-down-payment-assistance-infographic.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/wshfc-down-payment-assistance-infographic.jpg" width="1080" height="1900" alt="Washington State down payment assistance programs compared: Home Advantage DPA (3 to 5 percent of the loan at 0 percent), Needs-Based (up to $10,000 at 1 percent), House Key Opportunity (up to $15,000 at 1 percent), HomeChoice (up to $15,000), Veterans (up to $10,000 at 3 percent) and Covenant Homeownership (up to $150,000), with Spokane income limits."></a>
-          <figcaption>
-            <h3>State Down Payment Assistance Programs</h3>
-            <p>Every WSHFC assistance program side by side, with amounts, rates and Spokane income limits.</p>
-            <p class="dpa-links"><a href="images/wshfc-down-payment-assistance-infographic.jpg" download>Download &rarr;</a></p>
-          </figcaption>
-        </figure>
-        <figure class="dpa-card">
-          <a class="dpa-img" href="images/home-advantage-house-key-infographic.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/home-advantage-house-key-infographic.jpg" width="1080" height="1900" alt="Home Advantage and House Key Opportunity compared for Spokane County: Home Advantage income limit $215,000 statewide with no first-time buyer requirement; House Key Opportunity income limits $118,000 or $135,000 and a $500,000 price limit for first-time buyers."></a>
-          <figcaption>
-            <h3>Home Advantage &amp; House Key Opportunity</h3>
-            <p>The two state home loans every assistance program pairs with, and which one may fit you.</p>
-            <p class="dpa-links"><a href="images/home-advantage-house-key-infographic.jpg" download>Download &rarr;</a></p>
-          </figcaption>
-        </figure>
-        <figure class="dpa-card">
-          <a class="dpa-img" href="images/covenant-homeownership-program-infographic.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/covenant-homeownership-program-infographic.jpg" width="1080" height="1900" alt="Covenant Homeownership Program guide: up to $150,000 at 0 percent interest for eligible first-time buyers with pre-1968 Washington roots, income at or below 120 percent of area median income, possible forgiveness after five years, and the current pre-reservation process."></a>
-          <figcaption>
-            <h3>Covenant Homeownership Program</h3>
-            <p>Who qualifies, what it offers, Spokane's income limit, and how the current waitlist works.</p>
-            <p class="dpa-links"><a href="images/covenant-homeownership-program-infographic.jpg" download>Download &rarr;</a></p>
-          </figcaption>
-        </figure>
+      <div class="dpa-cols dpa-stats"><div class="dpa-box"><strong class="dpa-big">$0</strong><span>Monthly payment on the assistance loan</span></div><div class="dpa-box"><strong class="dpa-big">0&ndash;3%</strong><span>Interest, depending on the program</span></div><div class="dpa-box"><strong class="dpa-big">Free</strong><span>Homebuyer class, required for every program</span></div></div>
+      <div class="dpa-table dpa-stack" tabindex="0" role="region" aria-label="Compare the programs: Spokane County">
+        <table>
+          <caption>Compare the programs: Spokane County</caption>
+          <thead><tr><th scope="col">Program</th><th scope="col">Amount</th><th scope="col">Rate</th><th scope="col">Best for</th><th scope="col">First-time buyer?</th><th scope="col">Income limit (Spokane)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Home Advantage DPA</th><td data-label="Amount"><span>3%, 4% or 5% of the loan</span></td><td data-label="Rate"><span>0%</span></td><td data-label="Best for"><span>Most buyers; the go-to option</span></td><td data-label="First-time buyer?"><span>No</span></td><td data-label="Income limit (Spokane)"><span>$215,000 statewide</span></td></tr>
+            <tr><th scope="row">Home Advantage Needs-Based</th><td data-label="Amount"><span>Up to $10,000</span></td><td data-label="Rate"><span>1%</span></td><td data-label="Best for"><span>Lower-priced homes (under about $250,000); needs assessment, veterans exempt</span></td><td data-label="First-time buyer?"><span>No</span></td><td data-label="Income limit (Spokane)"><span>$126,800</span></td></tr>
+            <tr><th scope="row">House Key Opportunity DPA</th><td data-label="Amount"><span>Up to $15,000</span></td><td data-label="Rate"><span>1%</span></td><td data-label="Best for"><span>Lower-income first-time buyers; needs assessment, veterans exempt</span></td><td data-label="First-time buyer?"><span>Yes*</span></td><td data-label="Income limit (Spokane)"><span>$67,450 (1&ndash;2 people)<br>$84,300 (3+)</span></td></tr>
+            <tr><th scope="row">HomeChoice DPA</th><td data-label="Amount"><span>Up to $15,000</span></td><td data-label="Rate"><span>1%</span></td><td data-label="Best for"><span>Buyer or household member with a disability; needs assessment and one-on-one counseling</span></td><td data-label="First-time buyer?"><span>Yes*</span></td><td data-label="Income limit (Spokane)"><span>$126,800</span></td></tr>
+            <tr><th scope="row">Veterans DPA</th><td data-label="Amount"><span>Up to $10,000</span></td><td data-label="Rate"><span>3%</span></td><td data-label="Best for"><span>Washington veterans and eligible surviving family</span></td><td data-label="First-time buyer?"><span>Yes*</span></td><td data-label="Income limit (Spokane)"><span>$126,800</span></td></tr>
+            <tr><th scope="row"><a href="#covenant">Covenant Homeownership</a></th><td data-label="Amount"><span>Up to 20% of the price (max $150,000), plus closing costs</span></td><td data-label="Rate"><span>0%</span></td><td data-label="Best for"><span>Families with pre-1968 Washington roots who meet the program rules; may be forgiven</span></td><td data-label="First-time buyer?"><span>Yes</span></td><td data-label="Income limit (Spokane)"><span>$132,600</span></td></tr>
+          </tbody>
+        </table>
       </div>
-      <p class="dpa-note">Information only, not a loan offer. Program details from WSHFC as of December 2026 and subject to change. Eligibility, credit and income approval are determined through a Commission-trained lender. Free help: Washington Homeownership Hotline, 1-877-894-4663, or <a href="https://heretohome.org/" target="_blank" rel="noopener">HeretoHome.org</a>.</p>
+      <p class="dpa-fine">*First-time buyer required unless buying in a Target Area. Limits shown are for Spokane. In King and Snohomish counties they are $164,400 for Needs-Based, HomeChoice and Veterans, and $93,350 (1&ndash;2 people) or $116,650 (3+) for House Key Opportunity DPA. Regional programs also exist for East King County (ARCH, up to $30,000) and Bellingham (up to $40,000).</p>
+      <div class="dpa-cols">
+        <div><h3>How repayment works</h3><ul class="dpa-list"><li><strong>No monthly payment</strong> on the assistance loan</li><li>Repaid when you sell, refinance or transfer the home, stop living in it, or pay off the mortgage (30 years at most)</li><li>Use it for down payment and closing costs</li><li>Owner-occupied homes only</li></ul></div>
+        <div><h3>How to get started</h3><ol class="dpa-list"><li>Take the free WSHFC homebuyer class and keep your certificate.</li><li>Get pre-approved with a Commission-trained lender.</li><li><a href="tel:5092902069">Call me</a> to start your home search with your budget in hand.</li></ol></div>
+      </div>
+      <p class="dpa-download"><a class="btn btn-red" href="images/wshfc-down-payment-assistance-infographic-dec-2026.jpg" download>Download the down payment programs infographic &darr;</a></p>
     </div>
   </section>
+
+  <section class="block section-alt" id="home-loans">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">State Home Loans</div>
+        <h2>Home Advantage vs. House Key Opportunity.</h2>
+        <p class="dpa-intro"><strong>Two state-sponsored first mortgages, each with its own down payment help.</strong> Every WSHFC assistance loan has to be paired with a state first mortgage. Here&rsquo;s how these two compare for Spokane buyers.</p>
+      </div>
+      <div class="dpa-table dpa-stack" tabindex="0" role="region" aria-label="Side by side: Spokane County">
+        <table>
+          <caption>Side by side: Spokane County</caption>
+          <thead><tr><th scope="col"></th><th scope="col">Home Advantage</th><th scope="col">House Key Opportunity</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Best for</th><td data-label="Home Advantage"><span>Moderate-income buyers, including repeat buyers</span></td><td data-label="House Key Opportunity"><span>Low-to-moderate-income first-time buyers</span></td></tr>
+            <tr><th scope="row">Household income limit</th><td data-label="Home Advantage"><span>$215,000 statewide, any household size</span></td><td data-label="House Key Opportunity"><span>$118,000 (1&ndash;2 people) or $135,000 (3+)<br>Target Area: $130,000 or $150,000</span></td></tr>
+            <tr><th scope="row">Purchase price limit</th><td data-label="Home Advantage"><span>No county price cap posted</span></td><td data-label="House Key Opportunity"><span>$500,000<br>Target Area: $550,000</span></td></tr>
+            <tr><th scope="row">First-time buyer?</th><td data-label="Home Advantage"><span>Not required</span></td><td data-label="House Key Opportunity"><span>Required (no home owned and lived in for 3 years), unless buying in a Target Area or an honorably discharged veteran</span></td></tr>
+            <tr><th scope="row">Property types</th><td data-label="Home Advantage"><span>Single-family, townhome, condo, manufactured home or <a href="house-hack-duplex.html">duplex</a></span></td><td data-label="House Key Opportunity"><span>Single-family, townhome, condo or manufactured home</span></td></tr>
+            <tr><th scope="row">Down payment help</th><td data-label="Home Advantage"><span>Home Advantage DPA: 3%, 4% or 5% of the loan at 0%, or Needs-Based up to $10,000 at 1%</span></td><td data-label="House Key Opportunity"><span>Opportunity DPA: up to $15,000 at 1% (income limit $67,450 or $84,300)</span></td></tr>
+            <tr><th scope="row">Also pairs with</th><td data-label="Home Advantage"><span>Covenant, HomeChoice, Veterans DPA</span></td><td data-label="House Key Opportunity"><span>Covenant, HomeChoice, Veterans DPA</span></td></tr>
+            <tr><th scope="row">Must be your home</th><td data-label="Home Advantage"><span>Yes, owner-occupied</span></td><td data-label="House Key Opportunity"><span>Yes, owner-occupied</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="dpa-fine">House Key limits are for Spokane and most counties, effective 9/15/2025. In King and Snohomish counties they are $175,000 or $200,000 income and a $725,000 price. Target Areas are federally designated census tracts; check the map at <a href="https://heretohome.org/program-limits/" target="_blank" rel="noopener">HeretoHome.org</a>. Habitat for Humanity and Community Land Trust buyers at or under 65% of area median income get special House Key rates.</p>
+      <div class="dpa-cols">
+        <div><h3>Both programs require</h3><ul class="dpa-list"><li>A <strong>Commission-trained loan officer</strong></li><li>A <strong>homebuyer education certificate</strong> for every borrower on the loan, valid 2 years (free class, or $50 online)</li><li>Assistance loans have no monthly payment and are due when you sell, refinance, move out or pay off the home</li></ul></div>
+        <div><h3>Which one fits?</h3><ul class="dpa-list"><li><strong>Earn more, own now, or buying a duplex?</strong> Start with Home Advantage.</li><li><strong>First-time buyer under the House Key limits?</strong> Ask your lender to price both. House Key with Opportunity DPA may cost less.</li></ul></div>
+      </div>
+      <p class="dpa-download"><a class="btn btn-red" href="images/home-advantage-house-key-infographic.jpg" download>Download the Home Advantage &amp; House Key infographic &darr;</a></p>
+    </div>
+  </section>
+
+  <section class="block" id="covenant">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Up to $150,000</div>
+        <h2>Covenant Homeownership Program.</h2>
+        <p class="dpa-intro"><strong>Down payment and closing cost help for first-time buyers whose families lived in Washington before the 1968 Fair Housing Act.</strong> Run by WSHFC, which alone decides who is eligible.</p>
+      </div>
+      <div class="dpa-cols dpa-stats"><div class="dpa-box"><strong class="dpa-big">$150K</strong><span>Maximum down payment help (up to 20% of the price), plus closing costs, as a second loan</span></div><div class="dpa-box"><strong class="dpa-big">0%</strong><span>Interest, with no monthly payment</span></div><div class="dpa-box"><strong class="dpa-big">5 yrs</strong><span>Possible forgiveness if your income was at or below 80% of area median income at purchase</span></div></div>
+      <h3 class="dpa-h3">Who qualifies: you must meet all 4</h3>
+      <div class="dpa-cols dpa-four">
+        <div class="dpa-box"><h4>1. Washington roots before 1968</h4><p>You, or a parent, grandparent or great-grandparent, lived in Washington before April 1968.</p></div>
+        <div class="dpa-box"><h4>2. Identified in the Covenant study</h4><p>That pre-1968 resident is Black, Hispanic, Native American or Alaska Native, Native Hawaiian or Pacific Islander, Korean, or Asian Indian.</p></div>
+        <div class="dpa-box"><h4>3. First-time homebuyer</h4><p>You and your spouse or co-buyer generally haven&rsquo;t owned a home in the past 3 years. Limited exceptions apply.</p></div>
+        <div class="dpa-box"><h4>4. Income at or below 120% of area median</h4><p>The household income limit is set by the county where you buy. <strong>Spokane County: $132,600.</strong></p></div>
+      </div>
+      <div class="dpa-table" tabindex="0" role="region" aria-label="Covenant household income limits, effective 6/8/2026">
+        <table>
+          <caption>Covenant household income limits, effective 6/8/2026</caption>
+          <thead><tr><th scope="col">County</th><th scope="col">Income limit</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Spokane County</th><td data-label="Income limit"><span><strong>$132,600</strong></span></td></tr>
+            <tr><th scope="row">King &amp; Snohomish</th><td data-label="Income limit"><span>$197,300</span></td></tr>
+            <tr><th scope="row">Pierce</th><td data-label="Income limit"><span>$152,750</span></td></tr>
+            <tr><th scope="row">Most rural counties</th><td data-label="Income limit"><span>$116,400</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="dpa-fine">Full county list at <a href="https://heretohome.org/covenant/" target="_blank" rel="noopener">HeretoHome.org/Covenant</a>.</p>
+      <div class="dpa-cols">
+        <div><h3>Loan and property rules</h3><ul class="dpa-list"><li><strong>First mortgage:</strong> conventional, FHA, VA, USDA or HUD 184</li><li><strong>Required:</strong> free homebuyer education class (online or in person)</li><li><strong>New:</strong> one-on-one counseling with a HUD-certified agency for buyers added to the list on or after December 1, 2026</li><li><strong>Repayment:</strong> due when you sell, transfer, refinance, move out or pay off the mortgage, unless forgiven</li><li><strong>Forgiveness</strong> applies to the assistance loan only, not the main mortgage; you must still own and live in the home</li><li>Manufactured homes are OK on a permanent foundation</li><li>Not for construction or remodeling</li><li>Can be layered with other assistance</li></ul></div>
+        <div><h3>How it works now</h3><p>There has been a pre-reservation list since April 20, 2026, because monthly demand is higher than the funds available.</p><ol class="dpa-list"><li>Work with a Commission-trained lender and take the homebuyer class.</li><li>Your lender uploads your pre-approval, family-history documents and class certificate.</li><li>Once accepted, you join the pre-reservation list.</li><li>When funds open, the Commission authorizes you in writing. You then have 30 days to go under contract.</li></ol></div>
+      </div>
+      <p class="dpa-warn"><strong>Don&rsquo;t write an offer before you have written authorization.</strong> Covenant loans can&rsquo;t be reserved without it, no exceptions.</p>
+      <p class="dpa-fine">The program is active as of December 2026 and funded by a $100 document recording fee. It is under federal review: HUD opened a Fair Housing inquiry in March 2026.</p>
+      <p class="dpa-download"><a class="btn btn-red" href="images/covenant-homeownership-program-infographic-dec-2026.jpg" download>Download the Covenant program infographic &darr;</a></p>
+      <p class="dpa-note">Information only, not a loan offer. Programs and limits are from WSHFC, checked December 22, 2026, and can change without notice. Credit, income and program approval are determined through a Commission-trained lender. Equal Housing Opportunity. Free help: Washington Homeownership Hotline, <a href="tel:18778944663">1-877-894-4663</a>, or <a href="https://heretohome.org/" target="_blank" rel="noopener">HeretoHome.org</a>.</p>
+    </div>
+  </section>
+
   <section class="block section-black">
     <div class="wrap">
       <div class="section-head">
