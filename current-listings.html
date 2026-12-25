@@ -11,13 +11,13 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Current Listings in Spokane County | Vienna Sprenkel</title>
-<meta name="description" content="Homes Vienna Sprenkel is representing now in the Spokane area, including Nine Mile Falls and Otis Orchards. View photos and details.">
+<title>Homes for Sale in Spokane, WA | Vienna Sprenkel</title>
+<meta name="description" content="See homes for sale in the Spokane area with REALTOR® Vienna Sprenkel. Search every home on the market and hear first about her new listings.">
 <link rel="canonical" href="https://vienna2homes.com/current-listings.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vienna Sprenkel, REALTOR®">
-<meta property="og:title" content="Current Listings in Spokane County | Vienna Sprenkel">
-<meta property="og:description" content="Homes Vienna Sprenkel is representing now in the Spokane area, including Nine Mile Falls and Otis Orchards. View photos and details.">
+<meta property="og:title" content="Homes for Sale in Spokane, WA | Vienna Sprenkel">
+<meta property="og:description" content="See homes for sale in the Spokane area with REALTOR® Vienna Sprenkel. Search every home on the market and hear first about her new listings.">
 <meta property="og:url" content="https://vienna2homes.com/current-listings.html">
 <meta property="og:image" content="https://vienna2homes.com/images/vienna-sprenkel-spokane-realtor.jpg">
 <meta name="twitter:card" content="summary">
@@ -786,6 +786,44 @@
     .page-header { padding: 48px 0; }
     .footer-logos { gap: 20px; }
   }
+  /* ---------- Rental request form ---------- */
+  .hh-form { border: 1px solid var(--line); border-top: 3px solid var(--red); background: var(--card-bg); border-radius: 2px; padding: 30px; }
+  .hh-form fieldset { border: none; margin: 0 0 26px; padding: 0 0 22px; border-bottom: 1px solid var(--line); }
+  .hh-form fieldset:last-of-type { border-bottom: none; }
+  .hh-form legend { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.25rem; color: var(--ink); padding: 0; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+  .hh-form legend span { width: 28px; height: 28px; border-radius: 50%; background: var(--black); color: #fff; font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; display: inline-flex; align-items: center; justify-content: center; }
+  .f-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 16px; }
+  .f-field { display: grid; gap: 6px; min-width: 0; margin-bottom: 16px; }
+  .f-row .f-field { margin-bottom: 0; }
+  .f-field label, .f-label { font-weight: 600; font-size: 0.92rem; }
+  .f-field input, .f-field select, .f-field textarea { font: inherit; font-size: 0.98rem; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; width: 100%; }
+  .f-field textarea { min-height: 96px; resize: vertical; }
+  .f-field input:focus, .f-field select:focus, .f-field textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: var(--red); }
+  .f-field .invalid, .hh-form .invalid { border-color: #C0392B !important; box-shadow: 0 0 0 1px #C0392B; }
+  .f-hint { color: var(--basalt); font-size: 0.82rem; }
+  .req { color: #C0392B; }
+  .f-money { position: relative; }
+  .f-money::before { content: "$"; position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--basalt); }
+  .f-money input { padding-left: 24px; }
+  .choices { display: flex; flex-wrap: wrap; gap: 8px; }
+  .choice { display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; cursor: pointer; background: var(--paper); font-size: 0.94rem; }
+  .choice:has(input:checked) { border-color: var(--red); box-shadow: inset 0 0 0 1px var(--red); }
+  .choice input, .f-field .choice input { accent-color: var(--red); margin: 0; width: auto; padding: 0; border: none; flex-shrink: 0; }
+  .choice { white-space: nowrap; }
+  .f-consent { display: flex; gap: 10px; align-items: flex-start; font-size: 0.94rem; }
+  .f-consent input { accent-color: var(--red); margin-top: 5px; }
+  .f-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 8px; }
+  .f-actions button { font: inherit; font-weight: 600; border: none; cursor: pointer; }
+  .f-actions button:disabled { opacity: 0.6; cursor: wait; }
+  .f-err { color: #C0392B; font-size: 0.92rem; }
+  .hh-table td.tour { text-align: center; }
+  .hh-table td.tour input { width: 20px; height: 20px; accent-color: var(--red); cursor: pointer; }
+  .hh-done { border: 1px solid var(--line); border-top: 3px solid var(--red); background: var(--card-bg); padding: 30px; border-radius: 2px; }
+  .hh-done h3 { font-size: 1.5rem; margin: 8px 0 10px; }
+  .hh-summary { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 18px 0 0; font-size: 0.94rem; }
+  .hh-summary dt { color: var(--basalt); font-weight: 600; }
+  .hh-summary dd { margin: 0; }
+  .hp { position: absolute; left: -9999px; }
 </style>
 <style>
   /* ===== Grouped site menu ===== */
@@ -899,17 +937,46 @@
   <div class="page-header">
     <div class="wrap">
       <div class="eyebrow">Current Listings</div>
-      <h1>Homes Vienna is representing now</h1>
-      <p>Tap a home to see the full photo tour. Questions or want a showing? Call or text (509) 290-2069.</p>
+      <h1>Homes for Sale in the Spokane Area</h1>
+      <p>My own listings go here first. You can also search every home on the market, and I can show you any of them. Call or text (509) 290-2069.</p>
     </div>
   </div>
+  <section class="block" id="for-sale">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">For Sale</div><h2>No listings of my own today.</h2></div>
+      <p style="max-width:720px;">New ones are coming. Until then, search every home on the market in the Spokane area and tell me which ones you'd like to see.</p>
+      <div class="listings-all"><a class="btn btn-red" href="https://www.homesinpacificnorthwest.com/" target="_blank" rel="noopener">Search all Spokane-area homes</a> <a class="btn btn-outline" href="dream-home-intake.html">Send me your wish list</a> <a class="btn btn-outline" href="sellers.html">Thinking about selling?</a></div>
+    </div>
+  </section>
+  <section class="block section-alt" id="tell-me-first">
+    <div class="wrap" style="max-width:860px;">
+      <div class="section-head"><div class="eyebrow">Tell Me First</div><h2>Hear about my next listing first.</h2><p>Leave your name and I'll reach out when I have a new home for sale.</p></div>
+      <form id="firstForm" class="hh-form" novalidate>
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="f-row">
+          <div class="f-field"><label for="name">Full name <span class="req">*</span></label><input id="name" name="name" type="text" autocomplete="name" required></div>
+          <div class="f-field"><label for="phone">Phone <span class="req">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="f-row">
+          <div class="f-field"><label for="email">Email <span class="req">*</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="f-field"><label for="lookingTo">I'm looking to</label><select id="lookingTo" name="lookingTo"><option>Buy</option><option>Sell</option><option>Buy and sell</option></select></div>
+        </div>
+        <div class="f-field"><label for="details">Area, size and budget</label><textarea id="details" name="details" placeholder="e.g. 3 bedrooms in north Spokane, up to $400,000"></textarea></div>
+        <label class="f-consent" for="consent"><input id="consent" name="consent" type="checkbox" required> <span>I agree to be contacted about homes by text, call, or email. <span class="req">*</span></span></label>
+        <div class="f-actions" style="margin-top:20px;"><button id="submitBtn" class="btn btn-red" type="submit">Tell me first</button><span id="formErr" class="f-err" role="alert"></span></div>
+      </form>
+      <div id="done" class="hh-done" hidden aria-live="polite"><div class="eyebrow">Received</div><h3>Thanks! You're on my list.</h3><p>I'll reach out when a new home comes up. Questions sooner? Call or text <a href="tel:5092902069" style="color:var(--red-dark);">(509) 290-2069</a>.</p></div>
+    </div>
+  </section>
   <section class="block">
     <div class="wrap">
-      <div class="listing-empty" style="max-width: 720px;">
-        <h2 style="margin-top: 0;">No homes for sale right now.</h2>
-        <p>New listings are coming soon. Thinking about selling, or want first word when the next home hits the market? Call or text (509) 290-2069.</p>
+      <div class="section-head"><div class="eyebrow">Keep Exploring</div><h2>Get to know Spokane neighborhoods</h2></div>
+      <div class="explore-grid">
+        <a class="explore-card" href="south-hill.html"><h3>South Hill</h3><p>Parks, older homes and shops above downtown.</p></a>
+        <a class="explore-card" href="hillyard.html"><h3>Hillyard</h3><p>A historic railroad neighborhood in northeast Spokane.</p></a>
+        <a class="explore-card" href="five-mile-prairie.html"><h3>Five Mile Prairie</h3><p>Newer homes and wide views on the north side.</p></a>
       </div>
-      <div class="listings-all"><a class="btn btn-red" href="tel:5092902069">Call or text Vienna</a> <a class="btn btn-outline" href="rentals.html">See rentals</a> <a class="btn btn-outline" href="https://www.homesinpacificnorthwest.com/" target="_blank" rel="noopener">Search all Spokane-area homes</a></div>
+      <div class="listings-all"><a class="btn btn-outline" href="neighborhoods.html">See all neighborhoods</a></div>
     </div>
   </section>
 </main>
@@ -965,6 +1032,31 @@
     </div>
   </div>
 </footer>
+<script>
+/* Same email service as the other forms: sends to viennasprenkel@hotmail.com, copy to vienna.sprenkel@dreamteam.homes. */
+(function(){
+  var form = document.getElementById("firstForm"), err = document.getElementById("formErr"), btn = document.getElementById("submitBtn");
+  form.addEventListener("submit", async function(e){
+    e.preventDefault(); err.textContent = ""; var firstBad = null;
+    form.querySelectorAll("[required]").forEach(function(el){
+      var bad = el.type === "checkbox" ? !el.checked : !el.value.trim() || !el.checkValidity();
+      el.classList.toggle("invalid", bad); if (bad && !firstBad) firstBad = el; });
+    if (firstBad){ err.textContent = "Please fill in the highlighted fields."; firstBad.focus(); return; }
+    var data = Object.fromEntries(new FormData(form)); data.consent = "Yes"; data._template = "table";
+    data._cc = "vienna.sprenkel@dreamteam.homes"; data._replyto = data.email;
+    data._subject = "Tell me first (" + data.lookingTo + "): " + data.name;
+    btn.disabled = true; btn.textContent = "Sending…";
+    try {
+      var res = await fetch("https://formsubmit.co/ajax/viennasprenkel@hotmail.com", {method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"}, body:JSON.stringify(data)});
+      if (!res.ok) throw new Error(res.status);
+      if (typeof gtag === "function") gtag("event", "generate_lead", { form_name: "tell_me_first" });
+      form.hidden = true; var done = document.getElementById("done"); done.hidden = false; done.scrollIntoView({behavior:"smooth", block:"center"});
+    } catch (x) { err.textContent = "That didn't go through. Try again, or call or text Vienna at (509) 290-2069."; }
+    finally { btn.disabled = false; btn.textContent = "Tell me first"; }
+  });
+  form.addEventListener("input", function(e){ e.target.classList.remove("invalid"); });
+})();
+</script>
 <script>
 (function(){
   var nav = document.querySelector(".vm-nav"); if (!nav) return;
